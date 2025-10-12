@@ -33,3 +33,14 @@ EC2 notes:
 
 
 """
+# WeatherCheckerAWS (Light Version)
+
+This version fetches **current weather** data only (no forecasting) to keep things lightweight and AWS-friendly.
+
+## Setup
+
+1. Copy `.env` & set your `OWM_API_KEY`.
+2. Install dependencies:
+
+   ```bash
+   pip3 install -r requirements.txt
