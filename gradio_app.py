@@ -36,4 +36,4 @@ with gr.Blocks() as demo:
     btn.click(fn=get_weather, inputs=city, outputs=output)
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=int(os.getenv("PORT", 7860)), share=True)
+    demo.launch(server_name="0.0.0.0", server_port=int(os.getenv("PORT", 7086)), share=True)
